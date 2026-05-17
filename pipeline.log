@@ -1,0 +1,16 @@
+2026-05-16 07:49:49,387 INFO pipeline started
+2026-05-16 07:49:50,412 INFO Extracted data for MSFT: 30 rows
+2026-05-16 07:49:51,182 INFO Extracted data for TSLA: 30 rows
+2026-05-16 07:49:51,941 INFO Extracted data for GOOGL: 30 rows
+2026-05-16 07:49:52,767 INFO Extracted data for AMZN: 30 rows
+2026-05-16 07:49:52,768 INFO Total records extracted: 120
+2026-05-16 07:49:52,978 INFO transform done: 120 rows
+2026-05-16 07:49:54,121 INFO Data loaded to database: 120 rows
+2026-05-16 07:51:29,998 INFO pipeline started
+2026-05-16 07:51:30,833 INFO Extracted data for MSFT: 30 rows
+2026-05-16 07:51:31,608 INFO Extracted data for TSLA: 30 rows
+2026-05-16 07:51:32,292 INFO Extracted data for GOOGL: 30 rows
+2026-05-16 07:51:33,133 INFO Extracted data for AMZN: 30 rows
+2026-05-16 07:51:33,312 INFO Total records extracted: 120
+2026-05-16 07:51:33,346 INFO transform done: 120 rows
+2026-05-16 07:51:33,601 INFO Data loaded to database: 120 rows
